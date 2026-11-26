@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+/data/*
+!/data/lesson.fa
+!/data/human_pilot.fa
+!/data/human_pilot_labels.tsv
+!/data/rfam_pilot.fa
+!/data/rfam_ids.tsv
+/results/*
+!/results/published_S1.tsv

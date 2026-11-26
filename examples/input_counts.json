@@ -1,0 +1,12 @@
+{
+  "windows": 633937,
+  "full_length_windows": 622570,
+  "alternate_transcript_placements_omitted": 47,
+  "unique_sequences": 427537,
+  "recovered_by_sequence": 3549,
+  "transcripts": 53957,
+  "published": 3750,
+  "matched": 3510,
+  "missing_id": 215,
+  "different": 25
+}

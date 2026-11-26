@@ -1,0 +1,27 @@
+ENST00000483233_part_8
+Number of possible basepairs: 278
+Overlapping part of loops 1:
+(0, 5) | (11, 16) | Average MI: 9.356011
+(0, 4) | (119, 123) | Average MI: 10.270467
+Overlapping part of loops 2:
+(77, 84) | (135, 142) | Average MI: 7.271775
+(90, 94) | (138, 142) | Average MI: 11.546080
+$$$
+ENST00000383827_part_6
+Number of possible basepairs: 140
+Overlapping part of loops 1:
+(92, 98) | (116, 122) | Average MI: 7.165701
+(107, 112) | (116, 121) | Average MI: 6.888776
+$$$
+ENST00000361661_part_1
+Number of possible basepairs: 245
+Overlapping part of loops 1:
+(46, 51) | (66, 71) | Average MI: 4.543436
+(48, 51) | (56, 59) | Average MI: 4.476887
+$$$
+ENST00000261254_part_11
+Number of possible basepairs: 318
+Overlapping part of loops 1:
+(137, 140) | (160, 163) | Average MI: 9.612228
+(142, 146) | (159, 163) | Average MI: 5.190743
+$$$

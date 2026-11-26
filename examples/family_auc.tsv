@@ -1,0 +1,6 @@
+family	inputs	scored	positive_scored	negative_scored	local_auc	published_auc
+RF00050	8	6	3	3	0.6666666666666667	0.7445402
+RF00059	8	4	2	2	0.5	0.7530364
+RF00162	8	1	0	1		0.8026721
+RF00167	8	2	2	0		0.64
+RF00168	8	6	3	3	0.6666666666666667	0.5
